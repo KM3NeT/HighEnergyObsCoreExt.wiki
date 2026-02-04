@@ -17,6 +17,14 @@
 
 ## Implementation in KM3NeT
 
+### Old: ANTARES eventlist + IRFs
+
+### New: ANTARES legacy for general use
+
+This contains
+
+- ...?
+
 ## Queries from Use cases
 
 ## Suggested extensions to ObsCore
