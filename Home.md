@@ -132,7 +132,7 @@ https://github.com/KM3NeT/HighEnergyObsCoreExt
 | t_intervals | observational time intervals | MOC, tbd. (currently not relevant) |  |
 | obs_mode | significantly impact the structure and characteristics of the resulting observation datasets | ? | unclear |
 | analysis_mode | processing impact | diffuse, pointsource, atmospheric | under which aspect the sample was analysed |
-| event_type | filtering of signatures | track, shower, tau | filtering for specific event signatures |
+| event_type | filtering of signatures | track, shower, double-bang | filtering for specific event signatures |
 
 ## Unused keys
 
