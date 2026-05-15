@@ -130,7 +130,7 @@ https://github.com/KM3NeT/HighEnergyObsCoreExt
 | energy_min/energy_max | Energy boundaries in GeV (how to define magnitude?) | 100-100 000 000 | How is the magnitude of this entry defined (eV, MeV, GeV?) |
 | ev_xel | number of events in list | int or -1 for irfs |  |
 | t_intervals | observational time intervals | MOC, tbd. (currently not relevant) |  |
-| obs_mode | significantly impact the structure and characteristics of the resulting observation datasets | ? | unclear |
+| obs_mode | significantly impact the structure and characteristics of the resulting observation datasets | dense-array, wide-array, radio | could be spacing of the detectors |
 | analysis_mode | processing impact | diffuse, pointsource, atmospheric | under which aspect the sample was analysed |
 | event_type | filtering of signatures | track, shower, double-bang | filtering for specific event signatures |
 
