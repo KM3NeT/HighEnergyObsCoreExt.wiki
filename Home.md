@@ -1,6 +1,6 @@
 # ObsCore fields for neutrino telescopes
 
-## Obscore standard
+## ObsCore standard
 
 https://github.com/ivoa-std/ObsCore
 
